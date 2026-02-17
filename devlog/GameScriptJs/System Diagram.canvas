@@ -1,0 +1,16 @@
+{
+	"nodes":[
+		{"id":"a7ea86b772412974","type":"group","x":-1080,"y":-1000,"width":1660,"height":1240,"label":"System"},
+		{"id":"0d311b3990d14e19","type":"file","file":"Architecture Diagram.canvas","x":-1000,"y":-940,"width":1280,"height":1120},
+		{"id":"488f3b2daa67e1a5","type":"text","text":"# PC/Electron","x":920,"y":-640,"width":250,"height":60},
+		{"id":"0531a55e6ed2c72b","type":"text","text":"# Webpage","x":920,"y":-160,"width":250,"height":60},
+		{"id":"7279cf0ac30588e2","type":"file","file":"Ownership/Compatibility Layer.md","x":360,"y":-1070,"width":400,"height":1380},
+		{"id":"e8f1465252378918","x":-920,"y":-1600,"width":1200,"height":470,"type":"file","file":"Ownership/Filedata.md"}
+	],
+	"edges":[
+		{"id":"3649ea4f7a070d42","fromNode":"7279cf0ac30588e2","fromSide":"left","toNode":"0d311b3990d14e19","toSide":"right","fromEnd":"arrow"},
+		{"id":"239c7772699e5a64","fromNode":"7279cf0ac30588e2","fromSide":"right","toNode":"0531a55e6ed2c72b","toSide":"top"},
+		{"id":"8859134c41fbea56","fromNode":"7279cf0ac30588e2","fromSide":"right","toNode":"488f3b2daa67e1a5","toSide":"bottom"},
+		{"id":"25a3c6e9c5eabead","fromNode":"e8f1465252378918","fromSide":"right","toNode":"7279cf0ac30588e2","toSide":"top"}
+	]
+}

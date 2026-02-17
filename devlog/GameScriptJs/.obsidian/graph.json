@@ -1,0 +1,65 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": true,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:ownership/GameLoop  ",
+      "color": {
+        "a": 1,
+        "rgb": 2818303
+      }
+    },
+    {
+      "query": "path:ownership/GameEntity",
+      "color": {
+        "a": 1,
+        "rgb": 16741120
+      }
+    },
+    {
+      "query": "file:.canvas",
+      "color": {
+        "a": 1,
+        "rgb": 16711867
+      }
+    },
+    {
+      "query": "path:Ownership/AudioMixer  ",
+      "color": {
+        "a": 1,
+        "rgb": 5431378
+      }
+    },
+    {
+      "query": "path:Ownership  ",
+      "color": {
+        "a": 1,
+        "rgb": 16711680
+      }
+    },
+    {
+      "query": "path:.",
+      "color": {
+        "a": 1,
+        "rgb": 43775
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": true,
+  "textFadeMultiplier": -3,
+  "nodeSizeMultiplier": 0.803872234118487,
+  "lineSizeMultiplier": 1.02771234832263,
+  "collapse-forces": true,
+  "centerStrength": 0.49768022840828,
+  "repelStrength": 9.72519628836545,
+  "linkStrength": 1,
+  "linkDistance": 178,
+  "scale": 0.9999999999999949,
+  "close": true
+}
