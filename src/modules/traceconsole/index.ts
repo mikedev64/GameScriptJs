@@ -5,9 +5,9 @@ export default class TraceConsole implements ITraceConsole {
         static instance: TraceConsole;
 
         private system_date: Date = new Date();
-        private callbacks: TCallback[] = [];
+        readonly callbacks: TCallback[] = [];
 
-        registry: ITrace[] = [];
+        readonly registry: ITrace[] = [];
 
         private constructor() {}
 
@@ -24,19 +24,49 @@ export default class TraceConsole implements ITraceConsole {
                 this.callbacks.forEach(event => event(data));
         }
 
-        Log({ message, caller, source = 'user' }: ITraceFiltered): void {
-                const date_assigned = `${this.system_date.getDay()}-${this.system_date.getMonth()}-${this.system_date.getFullYear()} / ${this.system_date.getHours()}:${this.system_date.getMinutes()}:${this.system_date.getSeconds()}`;
+        private getTime(): string {
+                return `${this.system_date.getDay()}-${this.system_date.getMonth()}-${this.system_date.getFullYear()} / ${this.system_date.getHours()}:${this.system_date.getMinutes()}:${this.system_date.getSeconds()}`;
+        }
 
-                this.registry.push({
-                        date: date_assigned,
+        private createLogData({ message, caller, source }: Required<ITraceFiltered>): Omit<ITrace, 'type'> {
+                return {
+                        date: this.getTime(),
                         caller,
                         message,
                         source,
-                        type: 'log'
-                });
+                };
         }
 
-        Warn(data: ITraceFiltered): void {}
+        Log({ message, caller, source = 'user' }: ITraceFiltered): void {
+                const registryEntry = {
+                        ...this.createLogData({ message, caller, source }),
+                        type: 'log',
+                } satisfies ITrace;
 
-        Error(data: ITraceFiltered): void {}
+                this.registry.push(registryEntry);
+
+                this.CallAttachedEvents(registryEntry);
+        }
+
+        Warn({ message, caller, source = 'user' }: ITraceFiltered): void {
+                const registryEntry = {
+                        ...this.createLogData({ message, caller, source }),
+                        type: 'warn',
+                } satisfies ITrace;
+
+                this.registry.push(registryEntry);
+
+                this.CallAttachedEvents(registryEntry);
+        }
+
+        Error({ message, caller, source = 'user' }: ITraceFiltered): void {
+                const registryEntry = {
+                        ...this.createLogData({ message, caller, source }),
+                        type: 'error',
+                } satisfies ITrace;
+
+                this.registry.push(registryEntry);
+
+                this.CallAttachedEvents(registryEntry);
+        }
 }

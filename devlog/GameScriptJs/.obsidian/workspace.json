@@ -8,23 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "84c67d1a3bac2ec3",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Architecture Diagram.canvas",
-                "viewState": {
-                  "x": -888.8285900292758,
-                  "y": -877.9135687426732,
-                  "zoom": -1.3333333333333333
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Architecture Diagram"
-            }
-          },
-          {
             "id": "6107f1901ce4dcb7",
             "type": "leaf",
             "state": {
@@ -60,9 +43,9 @@
               "state": {
                 "file": "Architecture Diagram.canvas",
                 "viewState": {
-                  "x": -983.441979174901,
-                  "y": -1625.6099686077712,
-                  "zoom": 0.3333333333333334
+                  "x": -304.0053715956159,
+                  "y": -919.9647726310598,
+                  "zoom": -0.6666666666666667
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -84,7 +67,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -248,8 +231,9 @@
       "markdown-importer:Open format converter": false
     }
   },
-  "active": "0e564cbd5c7a7583",
+  "active": "af06170cbff08830",
   "lastOpenFiles": [
+    "Ownership/TraceConsole.md",
     "Architecture Diagram.canvas",
     "System Diagram.canvas",
     "Flow.md",
@@ -284,7 +268,6 @@
     "Ownership/GameEntity/ComponentTransform.md",
     "create a link.md",
     "Untitled.base",
-    "Ownership/TraceConsole.md",
     "Ownership/GameEntity",
     "Assets",
     "Ownership",

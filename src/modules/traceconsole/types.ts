@@ -16,9 +16,9 @@ export type TCallback = (data: ITraceFiltered) => void;
 
 export default interface ITraceConsole {
         // Privates
-        callbacks: TCallback[];
+        readonly callbacks: TCallback[];
         // Properties
-        registry: ITrace[];
+        readonly registry: ITrace[];
         // Private Methods
         CallAttachedEvents(data: ITraceFiltered): void;
         // Methods
