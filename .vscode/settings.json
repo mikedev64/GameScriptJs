@@ -1,0 +1,11 @@
+{
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+                "source.fixAll.eslint": "always"
+        },
+        "eslint.validate": ["javascript", "javascriptreact", "typescript", "typescriptreact"],
+        "typescript.preferences.includePackageJsonAutoImports": "on",
+        "editor.tabSize": 8,
+        "editor.insertSpaces": true
+}
