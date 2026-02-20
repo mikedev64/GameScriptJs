@@ -12,7 +12,7 @@ export interface ITraceFiltered {
         source?: ITrace['source'];
 }
 
-export type TCallback = (data: ITraceFiltered) => void;
+export type TCallback = (data: ITrace) => void;
 
 export default interface ITraceConsole {
         // Privates

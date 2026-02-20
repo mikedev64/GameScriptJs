@@ -1,3 +1,4 @@
+import TraceToNavigatorConsole from './components/callbacks/console';
 import type { ITrace, ITraceFiltered, TCallback } from './types';
 import type ITraceConsole from './types';
 
@@ -5,22 +6,22 @@ export default class TraceConsole implements ITraceConsole {
         static instance: TraceConsole;
 
         private system_date: Date = new Date();
-        readonly callbacks: TCallback[] = [];
+        readonly callbacks: TCallback[] = [TraceToNavigatorConsole];
 
         readonly registry: ITrace[] = [];
 
-        private constructor() {}
+        private constructor() { /* empty */ }
 
         static getInstance(): TraceConsole {
                 if (!TraceConsole.instance) TraceConsole.instance = new TraceConsole();
                 return TraceConsole.instance;
         }
 
-        attachEvent(callback: (data: ITraceFiltered) => void): void {
+        attachEvent(callback: (data: ITrace) => void): void {
                 this.callbacks.push(callback);
         }
 
-        CallAttachedEvents(data: ITraceFiltered): void {
+        CallAttachedEvents(data: ITrace): void {
                 this.callbacks.forEach(event => event(data));
         }
 
