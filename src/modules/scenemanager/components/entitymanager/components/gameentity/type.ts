@@ -1,3 +1,6 @@
+import type IComponentAudio from "./components/audio/type";
+import type IComponentSprite from "./components/sprite/type";
+import type IComponentText from "./components/text/type";
 import type IComponentTransform from "./components/transform/type";
 
 export default interface IGameEntity {
@@ -5,8 +8,8 @@ export default interface IGameEntity {
         name: string;
         layer: number;
 
-        Transform: IComponentTransform;
-        /* Sprite?: IComponentSprite;
-        Audio?: IComponentAudio;
-        Text?: IComponentText; */
+        readonly Transform: IComponentTransform;
+        readonly Sprite?: IComponentSprite;
+        readonly Audio?: IComponentAudio;
+        readonly Text?: IComponentText;
 }
