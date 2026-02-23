@@ -6,4 +6,6 @@ export default interface IComponentAudio {
 
         Play(): void;
         Pause(): void;
+        Loop(): void;
+        setVolume(volume: number): void;        
 }

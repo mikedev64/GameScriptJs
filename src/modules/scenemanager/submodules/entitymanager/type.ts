@@ -1,4 +1,4 @@
-import type IGameEntity from "./components/gameentity/type";
+import type IGameEntity from "./modules/gameentity/type";
 
 export default interface IEntityManager {
     [entityName: string]: IGameEntity | ((name: string) => void);

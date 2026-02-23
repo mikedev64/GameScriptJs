@@ -1,4 +1,4 @@
-import type IEntityManager from "./components/entitymanager/type";
+import type IEntityManager from "./submodules/entitymanager/type";
 
 export default interface ISceneManager {
         readonly sceneList: {
